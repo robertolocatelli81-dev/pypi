@@ -33,6 +33,7 @@ OWNER = "robertolocatelli81-dev"
 # directory of the index (the normalized project name) -> repository whose releases it follows
 FOLLOWED = {
     "aee-verifier": "aee-verifier",
+    "agent-payment-chain": "agent-payment-chain",
     "ap2-evidence-pack": "ap2-evidence-pack",
     "cryptovalid-opencore": "cryptovalid-opencore",
     "omega-cra-evol": "omega-cra-evol",
